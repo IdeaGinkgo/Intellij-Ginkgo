@@ -3,8 +3,8 @@ package com.github.idea.ginkgo.execution;
 import com.github.idea.ginkgo.GinkgoRunConfiguration;
 import com.github.idea.ginkgo.execution.testing.GinkgoBuildRunningState;
 import com.github.idea.ginkgo.execution.testing.GinkgoRunningState;
+import com.goide.dlv.DlvDebugProcess;
 import com.goide.dlv.DlvDisconnectOption;
-import com.goide.execution.GoRunUtil;
 import com.goide.i18n.GoBundle;
 import com.intellij.execution.ExecutionException;
 import com.intellij.execution.ExecutionResult;
@@ -165,7 +165,7 @@ public class GinkgoRunner extends AsyncProgramRunner<RunnerSettings> {
 
     @NotNull
     protected XDebugProcessStarter createDebugProcessStarter(@Nullable ExecutionResult executionResult, @Nullable InetSocketAddress socket) {
-        return GoRunUtil.createDelveXDebugStarter(socket, executionResult, DlvDisconnectOption.KILL, false);
+        return DlvDebugProcess.createStarter(socket, executionResult, DlvDisconnectOption.KILL, false);
     }
 
     protected void runOnEdt(@NotNull Runnable runnable) {

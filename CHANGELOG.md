@@ -4,6 +4,10 @@
 
 ## [Unreleased]
 
+- Add support for 2026.3
+
+## [0.10.12] - 2026-11-11
+
 ### Chore
 
 - Add support for 2026.2
@@ -339,7 +343,9 @@
 - Hopefully improved test runner experience
 - Removed recursive flag for focus tests
 
-[Unreleased]: https://github.com/IdeaGinkgo/Intellij-Ginkgo/compare/v0.10.10...HEAD
+[Unreleased]: https://github.com/IdeaGinkgo/Intellij-Ginkgo/compare/v0.10.13...HEAD
+[0.10.13]: https://github.com/IdeaGinkgo/Intellij-Ginkgo/compare/v0.10.12...v0.10.13
+[0.10.12]: https://github.com/IdeaGinkgo/Intellij-Ginkgo/compare/v0.10.10...v0.10.12
 [0.10.10]: https://github.com/IdeaGinkgo/Intellij-Ginkgo/compare/v0.10.9...v0.10.10
 [0.10.9]: https://github.com/IdeaGinkgo/Intellij-Ginkgo/compare/v0.10.8...v0.10.9
 [0.10.8]: https://github.com/IdeaGinkgo/Intellij-Ginkgo/compare/v0.10.6...v0.10.8

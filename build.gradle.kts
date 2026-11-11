@@ -17,7 +17,7 @@ plugins {
 group = providers.gradleProperty("pluginGroup").get()
 version = providers.gradleProperty("pluginVersion").get()
 
-// IntelliJ Platform 2026.2 runs on Java 25.
+// IntelliJ Platform 2026.3 runs on Java 25.
 java {
     toolchain {
         languageVersion = JavaLanguageVersion.of(25)
@@ -61,6 +61,9 @@ dependencies {
         bundledPlugin("intellij.testRunner.plugin")
         // Go's debugger API references this platform module in 2026.2.
         bundledModule("intellij.platform.scriptDebugger.backend")
+        bundledModule("intellij.platform.scriptDebugger.ui")
+        bundledModule("intellij.platform.debugger")
+        bundledModule("intellij.platform.debugger.impl")
 
         pluginVerifier()
         zipSigner()
