@@ -115,7 +115,7 @@ public class GinkgoRunLineMarkerProviderTest extends BasePlatformTestCase {
         RunLineMarkerContributor.Info info = ginkgoRunLineMarkerProvider.getInfo(getSpecElement(file, spec));
         assertNotNull(info);
         assertEquals(AllIcons.RunConfigurations.TestState.Run, info.icon);
-        assertEquals(8, info.actions.length);
+        assertEquals(7, info.actions.length);
     }
 
     private void verifyEnableTestMarker(GoFile file, String spec) {
